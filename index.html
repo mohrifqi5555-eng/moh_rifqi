@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kopi kenangan pahit</title>
+
+    <!-- fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--feather icons-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- my style-->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!--alpinejs-->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <!--App-->
+    <script src="src/app.js"></script>
+  </head>
+
+  <body>
+    <!--navbar start-->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">kopi kenangan<span> pahit</span>.</a>
+
+      <div class="navbar-nav">
+        <a href="#home">home</a>
+        <a href="#about">tentang kami</a>
+        <a href="#menu">menu</a>
+        <a href="#products">produk</a>
+        <a href="#contact">kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button"
+          ><i data-feather="shopping-cart"></i
+        ></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!--search form start-->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="search here..." />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+      <!--search form end-->
+
+      <!--shopping cart start-->
+      <div class="shopping-cart">
+        <div class="cart-item">
+          <img
+            src="img/products/jairo-hernandez-15tZssSyd3w-unsplash.jpg"
+            alt="product 1"
+          />
+          <div class="item-detail">
+            <h3>product 1</h3>
+            <div class="item-price">IDR 30k</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+        <div class="cart-item">
+          <img
+            src="img/products/engin-akyurt--S4ArgaiyvQ-unsplash.jpg"
+            alt="product 2"
+          />
+          <div class="item-detail">
+            <h3>product 2</h3>
+            <div class="item-price">IDR 50k</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+      </div>
+      <!--shopping cart end-->
+    </nav>
+
+    <!--navbar end-->
+
+    <!--hero section start-->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Mari nikmati secangkir <span>kopi</span></h1>
+        <p>
+          “Ngopi bikin fokus, mood naik, hari jadi lebih produktif. dan suasana
+          hati yang lebih baik.”
+        </p>
+      </main>
+    </section>
+    <!--hero section end-->
+
+    <!--about section start-->
+    <section id="about" class="about">
+      <h2><span>tentang</span> kami</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="img/tentang kami.jpg" tentang kami="" />
+        </div>
+        <div class="content">
+          <h3>kenapa memilih kopi kami?</h3>
+          <p>harga bersahabat, dengan kualitas premium.</p>
+          <p>
+            dan Kopi anda memiliki karakter aroma yang kuat dan mudah di kenali.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--about section end-->
+
+    <!--Menu section start-->
+    <section id="menu" class="menu">
+      <h2><span>menu</span> kami</h2>
+      <p>kopi yang sangat nikmat</p>
+
+      <div class="row">
+        <div class="menu-crad">
+          <img
+            src="img/menu/yong-lee-HK6Ic5gPNWg-unsplash.jpg"
+            alt="espresso"
+            class="menu-crad-img"
+          />
+          <h3 class="menu-crad-title">- espresso -</h3>
+          <p class="menu-crad-price">IDR 20k</p>
+        </div>
+
+        <div class="menu-crad">
+          <img
+            src="img/menu/yong-lee-HK6Ic5gPNWg-unsplash.jpg"
+            alt="espresso"
+            class="menu-crad-img"
+          />
+          <h3 class="menu-crad-title">- espresso -</h3>
+          <p class="menu-crad-price">IDR 20k</p>
+        </div>
+      </div>
+    </section>
+    <!--Menu section end-->
+
+    <!--products section start-->
+    <section class="products" id="products">
+      <h2><span>produk unggulan</span> kami</h2>
+      <p>
+        Diracik dari biji kopi pilihan, Kopi Kendengan Pahit menawarkan aroma kuat dan rasa pahit khas yang menemani setiap momen santaimu.
+      </p>
+
+      <div class="row">
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+          </div>
+          <div class="product-image">
+            <img
+              src="img/products/engin-akyurt--S4ArgaiyvQ-unsplash.jpg"
+              alt="product 1"
+            />
+          </div>
+          <div class="product-conten">
+            <h3>coffe pahit 1</h3>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 25k <span>IDR 60k</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+          </div>
+          <div class="product-image">
+            <img
+              src="img/products/jairo-hernandez-15tZssSyd3w-unsplash.jpg"
+              alt="product 1"
+            />
+          </div>
+          <div class="product-conten">
+            <h3>coffe mantan</h3>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 50k <span>IDR 100k</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+          </div>
+          <div class="product-image">
+            <img
+              src="img/products/engin-akyurt--S4ArgaiyvQ-unsplash.jpg"
+              alt="product 1"
+            />
+          </div>
+          <div class="product-cinten">
+            <h3>coffe pahit 1</h3>
+            <div class="product-stars">
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 25k <span>IDR 60k</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--products section end-->
+
+    <!--contact section start-->
+    <section id="contact" class="contact">
+      <h2><span>kontak</span> kami</h2>
+      <p>kopi yang sangat nikmat</p>
+
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.5801114851306!2d113.48844017431105!3d-7.058521969171534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd9d11c4cf559e1%3A0x24ee357c4fa49359!2sJl.%20Raya%20Pegantenan%2C%20Kabupaten%20Pamekasan%2C%20Jawa%20Timur!5e0!3m2!1sen!2sid!4v1764310931612!5m2!1sen!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+
+        <form action="">
+          <div class="input-grup">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="nama" />
+          </div>
+          <div class="input-grup">
+            <i data-feather="mail"></i>
+            <input type="text" placeholder="mail" />
+          </div>
+          <div class="input-grup">
+            <i data-feather="phone"></i>
+            <input type="text" placeholder="no hp" />
+          </div>
+          <button type="submit" class="btn">kirim pesan</button>
+        </form>
+      </div>
+    </section>
+    <!--contact section end-->
+
+    <!--footer start-->
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="youtube"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">home</a>
+        <a href="#about">Tentang kami</a>
+        <a href="#menu">menu</a>
+        <a href="#contact">kontak</a>
+      </div>
+      <div class="credit">
+        <p>created by <a href="">ORENG ODIK </a>. | &copy; 2025.</p>
+      </div>
+    </footer>
+    <!--footer end-->
+
+    <!--modal box item detail start-->
+    <div class="modal" id="item-detail-modal">
+      <div class="modal-container">
+        <a href="#" class="close-icon"><i data-feather="x"></i></a>
+        <div class="modal-content">
+          <img src="img/products/jairo-hernandez-15tZssSyd3w-unsplash.jpg" alt="product 1">
+          <div class="product-content">
+            <h3>product 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis commodi magni autem itaque, pariatur iure excepturi ea sit vel ipsum.</p>
+             
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 25k <span>IDR 60k</span></div>
+            <a href="#"><i data-feather="shopping-cart"></i> <span>add to cart</span></a>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--modal box item detail end-->
+    <!--feather icons-->
+    <script>
+      feather.replace();
+    </script>
+
+    <!--my javascript-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
